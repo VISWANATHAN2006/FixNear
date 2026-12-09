@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+frontend/dist/
+backend/.venv/
+.venv/
+venv/
+
+# Python caches & tests
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Environment & local databases
+.env
+backend/.env
+*.db
+*.sqlite
+*.sqlite3
+
+# Local runtime uploads (keep sample verification doc)
+backend/uploads/avatars/
+backend/uploads/documents/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
