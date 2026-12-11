@@ -21,6 +21,7 @@ import {
   Menu,
   X,
   ArrowLeft,
+  Stethoscope,
 } from 'lucide-react'
 import { useAuth } from '../context/AuthContext'
 
@@ -28,6 +29,7 @@ const ROLE_MENUS = {
   customer: [
     { to: '/customer/dashboard', label: 'Overview', icon: LayoutDashboard },
     { to: '/customer/bookings', label: 'My Bookings', icon: CalendarCheck },
+    { to: '/customer/diagnoses', label: 'Diagnosis History', icon: Stethoscope },
     { to: '/customer/saved', label: 'Saved Providers', icon: Heart },
     { to: '/customer/notifications', label: 'Notifications', icon: Bell },
     { to: '/customer/profile', label: 'Profile Settings', icon: User },

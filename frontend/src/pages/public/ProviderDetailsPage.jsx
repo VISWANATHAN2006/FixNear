@@ -39,8 +39,10 @@ export default function ProviderDetailsPage() {
   const [slotsLoading, setSlotsLoading] = useState(false)
   const [selectedTime, setSelectedTime] = useState('')
   const [serviceAddress, setServiceAddress] = useState('')
-  const [serviceCity, setServiceCity] = useState('Bengaluru')
-  const [problemDescription, setProblemDescription] = useState('')
+  const [serviceCity, setServiceCity] = useState('Perambalur')
+  const [problemDescription, setProblemDescription] = useState(
+    () => searchParams.get('problem') || ''
+  )
   const [paymentMethod, setPaymentMethod] = useState('demo_online')
   const [submitting, setSubmitting] = useState(false)
 
@@ -132,6 +134,14 @@ export default function ProviderDetailsPage() {
         problem_description: problemDescription,
         payment_method: paymentMethod,
       })
+      const diagnosisId = searchParams.get('diagnosis_id')
+      if (diagnosisId) {
+        await api
+          .patch(`/api/diagnosis/history/${diagnosisId}/link-booking`, {
+            booking_id: data.id,
+          })
+          .catch(() => {})
+      }
       showToast(`Booking ${data.booking_code} submitted!`, 'success')
       navigate(`/bookings/${data.id}`)
     } catch (err) {
@@ -442,7 +452,7 @@ export default function ProviderDetailsPage() {
                   type="text"
                   value={serviceCity}
                   onChange={(e) => setServiceCity(e.target.value)}
-                  placeholder="Bengaluru"
+                  placeholder="Perambalur"
                   className="w-full rounded-xl border border-slate-200 px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
                 />
               </div>

@@ -9,7 +9,7 @@ class RegisterCustomerRequest(BaseModel):
     password: str = Field(..., min_length=6, max_length=128)
     phone: Optional[str] = Field(None, max_length=30)
     city: Optional[str] = Field(None, max_length=120)
-    state: Optional[str] = Field(None, max_length=120)
+    state: Optional[str] = Field("Tamil Nadu", max_length=120)
     address_line: Optional[str] = Field(None, max_length=255)
     postal_code: Optional[str] = Field(None, max_length=20)
     latitude: Optional[float] = None
@@ -25,7 +25,7 @@ class RegisterProviderRequest(BaseModel):
     bio: Optional[str] = None
     experience_years: int = Field(0, ge=0, le=70)
     base_city: str = Field(..., min_length=2, max_length=120)
-    base_state: Optional[str] = Field(None, max_length=120)
+    base_state: Optional[str] = Field("Tamil Nadu", max_length=120)
     address_line: Optional[str] = Field(None, max_length=255)
     latitude: Optional[float] = None
     longitude: Optional[float] = None

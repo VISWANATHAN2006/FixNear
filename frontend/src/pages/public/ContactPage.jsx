@@ -27,7 +27,7 @@ export default function ContactPage() {
           {[
             { icon: Mail, label: 'Email Support', value: 'support@fixnear.com' },
             { icon: Phone, label: 'Helpline', value: '+91 80 4000 9000' },
-            { icon: MapPin, label: 'Operations Hub', value: 'Koramangala, Bengaluru 560034' },
+            { icon: MapPin, label: 'Operations Hub', value: 'Perambalur, Tamil Nadu 621212' },
           ].map((item) => {
             const Icon = item.icon
             return (

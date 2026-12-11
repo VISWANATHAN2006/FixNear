@@ -23,8 +23,9 @@ export default function RegisterPage() {
     formState: { errors },
   } = useForm({
     defaultValues: {
-      base_city: 'Bengaluru',
-      city: 'Bengaluru',
+      base_city: 'Perambalur',
+      city: 'Perambalur',
+      base_state: 'Tamil Nadu',
       coverage_radius_km: 15,
       experience_years: 2,
     },
@@ -71,10 +72,11 @@ export default function RegisterPage() {
           bio: values.bio,
           experience_years: Number(values.experience_years || 0),
           base_city: values.base_city,
+          base_state: 'Tamil Nadu',
           address_line: values.address_line,
           coverage_radius_km: Number(values.coverage_radius_km || 15),
-          latitude: values.latitude ? Number(values.latitude) : 12.9716,
-          longitude: values.longitude ? Number(values.longitude) : 77.5946,
+          latitude: values.latitude ? Number(values.latitude) : 11.2342,
+          longitude: values.longitude ? Number(values.longitude) : 78.8807,
         })
         showToast('Provider account created! Upload verification docs to get approved.', 'success')
         navigate('/provider/profile')

@@ -103,7 +103,7 @@ export default function HomePage() {
                   type="text"
                   value={selectedCity}
                   onChange={(e) => setSelectedCity(e.target.value)}
-                  placeholder="City (e.g. Bengaluru)"
+                  placeholder="City (e.g. Perambalur)"
                   className="w-full text-sm focus:outline-none placeholder:text-slate-400"
                 />
               </div>
@@ -115,19 +115,30 @@ export default function HomePage() {
               </button>
             </form>
 
-            <div className="mt-6 flex flex-wrap items-center gap-6 text-xs sm:text-sm text-blue-100">
-              <span className="flex items-center gap-1.5">
-                <CheckCircle2 className="w-4 h-4 text-emerald-300" />
-                Distance-based Haversine matching
-              </span>
-              <span className="flex items-center gap-1.5">
-                <CheckCircle2 className="w-4 h-4 text-emerald-300" />
-                Interactive OpenStreetMap view
-              </span>
-              <span className="flex items-center gap-1.5">
-                <CheckCircle2 className="w-4 h-4 text-emerald-300" />
-                Verified customer reviews
-              </span>
+            <div className="mt-6 flex flex-wrap items-center justify-between gap-4">
+              <div className="flex flex-wrap items-center gap-6 text-xs sm:text-sm text-blue-100">
+                <span className="flex items-center gap-1.5">
+                  <CheckCircle2 className="w-4 h-4 text-emerald-300" />
+                  Distance-based Haversine matching
+                </span>
+                <span className="flex items-center gap-1.5">
+                  <CheckCircle2 className="w-4 h-4 text-emerald-300" />
+                  Interactive OpenStreetMap view
+                </span>
+                <span className="flex items-center gap-1.5">
+                  <CheckCircle2 className="w-4 h-4 text-emerald-300" />
+                  Verified customer reviews
+                </span>
+              </div>
+
+              <Link
+                to="/diagnosis"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white text-xs sm:text-sm font-semibold transition-colors"
+              >
+                <Sparkles className="w-4 h-4 text-amber-300" />
+                Not sure what&apos;s wrong? Try Smart Diagnosis
+                <ArrowRight className="w-4 h-4" />
+              </Link>
             </div>
           </div>
         </div>

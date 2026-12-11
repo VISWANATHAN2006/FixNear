@@ -78,6 +78,9 @@ export default function Navbar() {
             <NavLink to="/services" className={navLinkClass}>
               Services
             </NavLink>
+            <NavLink to="/diagnosis" className={navLinkClass}>
+              Smart Diagnosis
+            </NavLink>
             <NavLink to="/about" className={navLinkClass}>
               About
             </NavLink>
@@ -157,6 +160,9 @@ export default function Navbar() {
             </NavLink>
             <NavLink to="/services" onClick={() => setMobileOpen(false)} className={navLinkClass}>
               Services
+            </NavLink>
+            <NavLink to="/diagnosis" onClick={() => setMobileOpen(false)} className={navLinkClass}>
+              Smart Diagnosis
             </NavLink>
             <NavLink to="/about" onClick={() => setMobileOpen(false)} className={navLinkClass}>
               About

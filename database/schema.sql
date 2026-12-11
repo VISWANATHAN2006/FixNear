@@ -231,3 +231,30 @@ CREATE TABLE IF NOT EXISTS saved_providers (
   CONSTRAINT fk_saved_provider FOREIGN KEY (provider_id) REFERENCES provider_profiles(id) ON DELETE CASCADE,
   CONSTRAINT uq_saved_customer_provider UNIQUE (customer_id, provider_id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 13. Repair Diagnoses History Table
+CREATE TABLE IF NOT EXISTS repair_diagnoses (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  customer_id INT NOT NULL,
+  problem_description TEXT NOT NULL,
+  location_city VARCHAR(120) NULL,
+  latitude DOUBLE NULL,
+  longitude DOUBLE NULL,
+  primary_category_id INT NULL,
+  primary_category_name VARCHAR(120) NULL,
+  primary_issue_title VARCHAR(200) NOT NULL,
+  severity VARCHAR(30) NOT NULL DEFAULT 'Medium',
+  confidence_score DOUBLE NOT NULL DEFAULT 0.0,
+  insufficient_info TINYINT(1) NOT NULL DEFAULT 0,
+  estimated_min_cost DECIMAL(10, 2) NULL,
+  estimated_max_cost DECIMAL(10, 2) NULL,
+  diagnosis_result_json TEXT NOT NULL,
+  recommendations_json TEXT NOT NULL,
+  linked_booking_id INT NULL,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  CONSTRAINT fk_diag_customer FOREIGN KEY (customer_id) REFERENCES users(id) ON DELETE CASCADE,
+  CONSTRAINT fk_diag_category FOREIGN KEY (primary_category_id) REFERENCES service_categories(id) ON DELETE SET NULL,
+  CONSTRAINT fk_diag_booking FOREIGN KEY (linked_booking_id) REFERENCES bookings(id) ON DELETE SET NULL,
+  INDEX idx_diag_customer_created (customer_id, created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

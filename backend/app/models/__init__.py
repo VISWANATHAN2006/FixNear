@@ -13,6 +13,7 @@ from app.models.booking import (
     Notification,
     SavedProvider,
 )
+from app.models.diagnosis import RepairDiagnosis
 
 __all__ = [
     "User",
@@ -27,4 +28,5 @@ __all__ = [
     "Review",
     "Notification",
     "SavedProvider",
+    "RepairDiagnosis",
 ]

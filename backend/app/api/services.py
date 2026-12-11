@@ -60,6 +60,7 @@ def list_public_services(
             "provider_name": s.provider.user.full_name,
             "provider_business_name": s.provider.business_name,
             "provider_city": s.provider.base_city,
+            "provider_state": s.provider.base_state,
             "provider_rating": round(s.provider.avg_rating, 2),
             "provider_avatar": s.provider.avatar_url,
             "category_id": s.category_id,

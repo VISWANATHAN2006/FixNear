@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { CalendarCheck, CheckCircle2, Clock, Heart, Wallet, Search, ArrowRight } from 'lucide-react'
+import { CalendarCheck, CheckCircle2, Clock, Heart, Wallet, Search, ArrowRight, Stethoscope } from 'lucide-react'
 import api from '../../services/api'
 import { formatCurrency, formatDate, formatTime } from '../../utils/constants'
 import StatusBadge from '../../components/StatusBadge'
@@ -41,12 +41,20 @@ export default function CustomerDashboard() {
           <h1 className="text-2xl font-extrabold text-slate-900">Customer Dashboard</h1>
           <p className="text-sm text-slate-500">Track your bookings, payments, and saved technicians.</p>
         </div>
-        <Link
-          to="/providers"
-          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold self-start"
-        >
-          <Search className="w-4 h-4" /> Find a Provider
-        </Link>
+        <div className="flex flex-wrap gap-2.5 self-start">
+          <Link
+            to="/diagnosis"
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-blue-200 bg-blue-50 hover:bg-blue-100 text-blue-700 text-sm font-semibold"
+          >
+            <Stethoscope className="w-4 h-4" /> Smart Diagnosis
+          </Link>
+          <Link
+            to="/providers"
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold"
+          >
+            <Search className="w-4 h-4" /> Find a Provider
+          </Link>
+        </div>
       </div>
 
       <div className="grid grid-cols-2 lg:grid-cols-5 gap-4">

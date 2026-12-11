@@ -44,7 +44,7 @@ export default function ProviderMap({
     ? [userLocation.lat, userLocation.lng]
     : validProviders.length > 0
     ? [validProviders[0].latitude, validProviders[0].longitude]
-    : [12.9716, 77.5946]
+    : [11.2342, 78.8807]
 
   return (
     <div

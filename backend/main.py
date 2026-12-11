@@ -10,6 +10,7 @@ from app.api import (
     categories,
     customers,
     dashboard,
+    diagnosis,
     notifications,
     payments,
     providers,
@@ -62,6 +63,7 @@ app.include_router(payments.router)
 app.include_router(reviews.router)
 app.include_router(notifications.router)
 app.include_router(admin.router)
+app.include_router(diagnosis.router)
 
 
 @app.get("/api/health", tags=["Health"])

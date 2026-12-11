@@ -127,7 +127,8 @@ export default function ServicesPage() {
                   <div className="flex items-center justify-between">
                     <span className="inline-flex items-center gap-1">
                       <MapPin className="w-3.5 h-3.5 text-blue-600" />
-                      {svc.provider_city || 'Local'}
+                      {svc.provider_city || 'Perambalur'}
+                      {svc.provider_state ? `, ${svc.provider_state}` : ', Tamil Nadu'}
                     </span>
                     <span className="inline-flex items-center gap-1">
                       <Clock className="w-3.5 h-3.5" />

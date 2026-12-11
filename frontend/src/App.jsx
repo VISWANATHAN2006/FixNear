@@ -14,6 +14,7 @@ import ProviderDetailsPage from './pages/public/ProviderDetailsPage'
 import ContactPage from './pages/public/ContactPage'
 import LoginPage from './pages/public/LoginPage'
 import RegisterPage from './pages/public/RegisterPage'
+import SmartDiagnosisPage from './pages/public/SmartDiagnosisPage'
 
 // Customer & Shared Pages
 import CustomerDashboard from './pages/customer/CustomerDashboard'
@@ -21,6 +22,7 @@ import CustomerBookings from './pages/customer/CustomerBookings'
 import BookingDetailsPage from './pages/customer/BookingDetailsPage'
 import CustomerProfile from './pages/customer/CustomerProfile'
 import SavedProvidersPage from './pages/customer/SavedProvidersPage'
+import DiagnosisHistoryPage from './pages/customer/DiagnosisHistoryPage'
 import NotificationsPage from './pages/shared/NotificationsPage'
 
 // Provider Pages
@@ -54,6 +56,7 @@ export default function App() {
               <Route path="/" element={<HomePage />} />
               <Route path="/about" element={<AboutPage />} />
               <Route path="/services" element={<ServicesPage />} />
+              <Route path="/diagnosis" element={<SmartDiagnosisPage />} />
               <Route path="/providers" element={<ProviderSearchPage />} />
               <Route path="/providers/:id" element={<ProviderDetailsPage />} />
               <Route path="/contact" element={<ContactPage />} />
@@ -83,6 +86,7 @@ export default function App() {
             >
               <Route path="dashboard" element={<CustomerDashboard />} />
               <Route path="bookings" element={<CustomerBookings />} />
+              <Route path="diagnoses" element={<DiagnosisHistoryPage />} />
               <Route path="saved" element={<SavedProvidersPage />} />
               <Route path="notifications" element={<NotificationsPage />} />
               <Route path="profile" element={<CustomerProfile />} />

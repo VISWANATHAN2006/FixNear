@@ -80,7 +80,10 @@ export default function ProviderCard({ provider, onToggleSave, showSave = true }
         <div className="mt-4 pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
           <div className="flex items-center gap-1.5">
             <MapPin className="w-3.5 h-3.5 text-blue-600" />
-            <span>{provider.base_city || 'Local Area'}</span>
+            <span>
+              {provider.base_city || 'Perambalur'}
+              {provider.base_state ? `, ${provider.base_state}` : ', Tamil Nadu'}
+            </span>
             {provider.distance_km !== null && provider.distance_km !== undefined && (
               <span className="px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700 font-semibold">
                 {provider.distance_km} km away

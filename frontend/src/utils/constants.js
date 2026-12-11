@@ -40,14 +40,14 @@ export const WEEKDAYS = [
 ]
 
 export const CITY_PRESETS = [
-  { label: 'Koramangala, Bengaluru', city: 'Bengaluru', lat: 12.9352, lng: 77.6245 },
-  { label: 'Indiranagar, Bengaluru', city: 'Bengaluru', lat: 12.9716, lng: 77.6412 },
-  { label: 'HSR Layout, Bengaluru', city: 'Bengaluru', lat: 12.9116, lng: 77.6389 },
-  { label: 'Whitefield, Bengaluru', city: 'Bengaluru', lat: 12.9698, lng: 77.75 },
-  { label: 'Jayanagar, Bengaluru', city: 'Bengaluru', lat: 12.925, lng: 77.5938 },
-  { label: 'Malleshwaram, Bengaluru', city: 'Bengaluru', lat: 13.0035, lng: 77.571 },
-  { label: 'Marathahalli, Bengaluru', city: 'Bengaluru', lat: 12.9591, lng: 77.6974 },
-  { label: 'Electronic City, Bengaluru', city: 'Bengaluru', lat: 12.8452, lng: 77.6602 },
+  { label: 'Perambalur Town, Tamil Nadu', city: 'Perambalur', lat: 11.2342, lng: 78.8807 },
+  { label: 'Thuraimangalam, Perambalur', city: 'Perambalur', lat: 11.2448, lng: 78.8752 },
+  { label: 'Veppanthattai, Perambalur', city: 'Veppanthattai', lat: 11.3472, lng: 78.8286 },
+  { label: 'Arumbavur, Perambalur', city: 'Arumbavur', lat: 11.3375, lng: 78.731 },
+  { label: 'Kunnam, Perambalur', city: 'Kunnam', lat: 11.2356, lng: 79.0273 },
+  { label: 'Padalur, Perambalur', city: 'Padalur', lat: 11.0908, lng: 78.822 },
+  { label: 'Labbaikudikadu, Perambalur', city: 'Labbaikudikadu', lat: 11.3396, lng: 79.0195 },
+  { label: 'Chettikulam, Perambalur', city: 'Chettikulam', lat: 11.1246, lng: 78.8295 },
 ]
 
 export const STATUS_COLORS = {
