@@ -1,0 +1,7 @@
+[tool.pyrefly]
+search-path = ["backend", "."]
+python-version = "3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]
+pythonpath = ["backend"]
